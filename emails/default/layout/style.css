@@ -1,0 +1,118 @@
+h1 {
+  font-weight: bold;
+  font-size: 25px;
+  line-height: 40px;
+  margin: 0 0 20px;
+}
+
+div {
+  color: #666;
+  font: normal 14px/24px Arial, Helvetica, Tahoma, Verdana, sans;
+}
+
+table {
+  border-spacing: 0;
+  border-collapse: collapse;
+}
+
+.container {
+  width: 640px;
+  margin: 20px auto 0 auto;
+}
+
+th, td {
+  padding: 0;
+}
+
+.container-head-cell {
+  padding: 15px;
+  text-align: left;
+}
+
+.container-footer {
+  height: 60px;
+}
+
+.container-footer-left {
+  border-bottom-left-radius: 6px;
+}
+
+.container-footer-right {
+  border-bottom-right-radius: 6px;
+  text-align: right;
+  padding: 20px;
+}
+
+.container-footer-text {
+  color: #fff;
+  font-size: 12px;
+  line-height: 20px;
+  opacity: .6;
+  padding: 10px 0 10px 15px;
+}
+
+.container-top-border {
+  height: 6px;
+}
+
+.container-content {
+  background-color: #fff;
+  padding: 30px;
+  border-left: 1px solid #DAE9F2;
+  border-right: 1px solid #DAE9F2
+}
+
+.logo-main {
+  width: 150px;
+}
+
+.small, small {
+  font-size: 80%;
+}
+
+.btn-download {
+  color: #fff !important;
+  font-weight: bold;
+  font-size: 14px;
+  line-height: 30px;
+  padding: 10px 30px;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.action-button {
+  font: bold 14px/30px Arial, Helvetica, Tahoma, Verdana, sans;
+  padding: 10px 30px;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.action-link {
+  font: bold 14px/30px Arial, Helvetica, Tahoma, Verdana, sans;
+  text-decoration: none;
+}
+
+.support-email {
+  font-weight: bold;
+}
+
+.disclaimer {
+  background-color: transparent;
+  font-size: 12px;
+  line-height: 20px;
+  opacity: .6;
+  padding: 10px;
+}
+
+.logo-footer {
+  width: 90px;
+}
+
+a:hover {
+  opacity: 0.83;
+  text-decoration: none;
+}
+
+.bold {
+  font-weight: bold
+}

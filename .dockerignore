@@ -1,0 +1,12 @@
+.git
+src/tests
+
+# ignore everything in deployment
+deployment/*
+# exceptions
+!/deployment/ssh
+
+# ignore everything in config folder
+config/*
+# exceptions
+!config/example.json

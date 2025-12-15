@@ -1,0 +1,14 @@
+body
+  table.container
+    thead
+      tr
+        th.container-head-cell(style=`background-color: ${primaryColor}`, colspan='12')
+          img.logo-main(src=`${headerLogoUrl}` alt=`${headerLogoAlt}`)
+    tbody
+      tr
+        td.container-top-border(colspan='12', style=`background-color: ${secondaryColor}`)
+      tr
+        td.container-content(colspan='12')
+          block content
+
+      include content_footer.pug

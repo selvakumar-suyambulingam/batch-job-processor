@@ -1,0 +1,14 @@
+tr
+  td.container-footer.container-footer-left(style=`background-color: ${primaryColor}` colspan='9')
+    p.container-footer-text
+      if footerText
+        | &copy; #{footerText}
+      br
+      | #{footerAddress}
+  td.container-footer.container-footer-right(style=`background-color: ${primaryColor}` colspan='3')
+    a(href=`${logoHrefUrl}` target='_blank')
+      img.logo-footer(src=`${footerLogoUrl}` alt=`${footerLogoAlt}`)
+tr
+  td(colspan='12')
+    p.disclaimer(style=`color: ${primaryColor}`)
+      | You are receiving this email because you are a member of our site.

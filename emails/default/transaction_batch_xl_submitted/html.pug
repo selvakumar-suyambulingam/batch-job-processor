@@ -1,0 +1,21 @@
+extends ../layout/main
+
+block content
+  h1(style=`color: ${primaryColor}`) Batch Transactions Submitted
+
+  div
+    p Hi #{name},
+
+    p
+      | Your Batch Process Transactions with task id <pre>#{jobId}</pre> has been submitted, and the transactions are currently being processed.
+      | Please check 
+      a.action-link(
+        style=`color: ${primaryColor} !important;background-color: ${backgroundColor}`
+        href=`${clientUrl}`
+        target='_blank' 
+      )
+
+      |for more details.
+
+    p
+      | Happy Selling!
